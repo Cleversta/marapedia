@@ -60,7 +60,7 @@ cd marapedia
 npm install
 ```
 
-Create a `.env.local` file with your own Supabase and Cloudflare R2 credentials, then:
+Copy `.env.example` to `.env.local` and fill in your own Supabase and Cloudflare R2 credentials, then:
 
 ```bash
 npm run dev
@@ -68,7 +68,9 @@ npm run dev
 
 ## License
 
-This project's source code is open for learning, contribution, and reuse. Content submitted to Marapedia (articles, songs, translations) is the shared cultural heritage of the Mara community — please respect its cultural significance if referencing or reusing it elsewhere.
+The source code is released under the [MIT License](LICENSE).
+
+The MIT License covers the code only, not the content. Content submitted to Marapedia (articles, songs, translations) is the shared cultural heritage of the Mara community — please respect its cultural significance if referencing or reusing it elsewhere.
 
 ## About
 

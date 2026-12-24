@@ -5,7 +5,9 @@ import { NextResponse } from 'next/server'
 export async function GET(request: Request) {
   const { searchParams, origin } = new URL(request.url)
   const code = searchParams.get('code')
-  const next = searchParams.get('next') ?? '/'
+  const nextParam = searchParams.get('next') ?? '/'
+  // Only follow paths on this site, so a crafted link can't send people elsewhere
+  const next = /^\/(?![\/\\])/.test(nextParam) ? nextParam : '/'
 
   if (code) {
     const cookieStore = await cookies()
